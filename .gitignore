@@ -1,0 +1,18 @@
+/.idea
+/02 形态学操作.py
+/03 图像平滑操作.py
+/04 边缘检测.py
+/05 模板检测.py
+/06 角点检测.py
+/07 人脸检测.py
+/08 尝试实时人脸检测.py
+/data
+/face.jpg
+/face2.png
+/face_detection_yunet_2023mar.onnx
+/face_detection_yunet_2026may.onnx
+/image1.jpg
+/jiaodian.jpg
+/opencv-4.x.zip
+/template.jpg
+/venv
